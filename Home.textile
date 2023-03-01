@@ -1,1 +1,13 @@
 Welcome to the Hydra wiki!
+
+Name of the group: HYDRA
+
+
+Members of the group:
+Alikhan Dilman
+Kartik Garg
+Rohit Suyawanshi
+Viktoriia Ostrovska
+
+Title of the selected project: 
+Hydrographic Survey Boat, Underwater Mine Detection & Motion Data Acquisition. 
