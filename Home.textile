@@ -2,12 +2,23 @@ Welcome to the Hydra wiki!
 
 Name of the group: HYDRA
 
-
 Members of the group:
-Alikhan Dilman
-Kartik Garg
-Rohit Suyawanshi
-Viktoriia Ostrovska
+# Alikhan Dilman
+# Kartik Garg
+# Rohit Suyawanshi
+# Viktoriia Ostrovska
 
 Title of the selected project: 
 Hydrographic Survey Boat, Underwater Mine Detection & Motion Data Acquisition. 
+
+Description: 
+The boat is controlled by using IoT concepts. The purpose of the system is hydrography and mine detection. Hydrographic mapping of the underwater surface is done by means of an ultrasound sensor, mine detection is based on an algorithm made to recognize specific data sets of object shapes similar to underwater mines (the data from the ultrasound sensor) and the system alarms the user using a buzzer. The motion of the ship is collected by a gyroscope and/or accelerometer.
+
+Required sensors:
+# Required sensors + equipment (preliminary):
+# Ultrasound sensor
+# Gyroscope/accelerometer
+# Relay (IoT data transmitter-receiver)
+# Arduino/Raspberry Pi
+# 2x electric motors 
+
