@@ -39,17 +39,22 @@ The Solidity code can be found in main directory of Github Project.
 
 The MineEventData struct is a fundamental part of this contract. It's designed to encapsulate all 
 the details relevant to a mine detection event. The struct has five fields:
+
  eventId: A uint acting as the unique identifier for each event. This helps in maintaining the 
 uniqueness of each recorded mine detection event. Assigned automatically, starting from 1.
+
  gpsPosition: A string that holds the GPS coordinates where the event occurred. This 
 geographical information is crucial for the tracking and handling of detected mines. In this 
 iteration of the code it is inputted manually, with the goal to automate retrieval of the 
 position from a navigation unit in future.
+
  timestamp: A uint representing the time when the event was logged, leveraging the 
 Ethereum block timestamp.
+
  depth: Another uint which records the distance from ship to the mine when it is detected. 
 This provides crucial information that can influence the approach and tools used for mine 
 removal. Also manually inputted, with the automation goal.
+
  isMine: A bool that flags whether a mine was detected or not. Decided by designated user, 
 monitoring the system. This could be useful for statistical analyses of false-positive rates, 
 among other things.
@@ -98,6 +103,7 @@ MineEventData struct is then created using the function inputs and the current b
 and is stored in the mineEventLog mapping.
 Finally, the function emits the MineEventLogged event with the newly recorded event's data as the
 parameters.
+
 retrieveMineEvent:
 This function allows the mineDetectionViewer account to retrieve information about a specific mine
 detection event. It's a view function (meaning it doesn't modify state) and is restricted by the 
