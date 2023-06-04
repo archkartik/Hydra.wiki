@@ -1,4 +1,5 @@
 1. Motivation
+
 Part of the Industry 4.0 Enabling Technology (I4ET) course is development of a smart contract that
 is connected to the main project. The smart contract has been written based on Ethereum 
 environment, using Solidity. As the main project of Team Hydra is fulfilling task to search, scan and
@@ -6,12 +7,14 @@ retrieve information of underwater mines by using a vessel, this contract focuse
 mine detection data that can be stored within blockchain in a secure way.
 
 2. Case
+
 Mine detection plays a crucial role in maintaining safe navigation and operations of sea vessels. 
 Main I4ET project is done to provide a basic framework for a system used to identify underwater 
 mines. A smart contract is investigated as a potential tool to improve the system with unique 
 features of blockchain environment.
 
 3. Users
+
 This smart contract operates on the basis of two parties being involved. The first party is
 responsible for the mine detection system, either automated system or the operator managing it.
 The second party is uses collected data, which could be represented by centralized command or
@@ -21,6 +24,7 @@ system) can add mine detection events to the contract, and only another pre-spec
 (the data viewer) can retrieve these events.
 
 4. Implementation
+
 This smart contract has been written in the Solidity programming language that runs on the 
 Ethereum Virtual Machine. To compile the code Remix IDE has been used, and the code has been
 run on the JavaScript VM(London) environment.
@@ -30,7 +34,9 @@ modifiers for access control and employs checks for data validation to prevent m
 The Solidity code can be found in main directory of Github Project.
 
 5. Structure
+
 5.1 Struct
+
 The MineEventData struct is a fundamental part of this contract. It's designed to encapsulate all 
 the details relevant to a mine detection event. The struct has five fields:
  eventId: A uint acting as the unique identifier for each event. This helps in maintaining the 
@@ -49,6 +55,7 @@ monitoring the system. This could be useful for statistical analyses of false-po
 among other things.
 
 5.2 State Variables
+
 Several state variables are declared:
  mineDetectionAdder: A hardcoded Ethereum address authorized to add new mine detection
 events to the contract.
@@ -59,11 +66,13 @@ the value. It's the main storage structure for all logged events.
  eventIdCounter: A counter used to generate unique event IDs.
 
 5.3 Events
+
 The contract emits a single event, MineEventLogged, whenever a new mine detection event is 
 logged. This event's parameters mirror those of the MineEventData struct and serve to store the 
 added data of a new event in the blockchain.
 
 5.4 Modifiers
+
 There are two function modifiers defined to enforce role-based access control:
  onlyAdder: This restricts a function's usage to the account at the mineDetectionAdder
 address.
@@ -71,10 +80,12 @@ address.
 address.
 
 5.5 Constructor
+
 The constructor function is simple; it initializes eventIdCounter to 1. By doing so, it sets up a 
 system where each subsequent mine event logged will have a unique identifier.
 
 5.6 Functions
+
 recordMineEvent:
 This function allows the adder to record a mine detection event. It's public but restricted by the 
 onlyAdder modifier, meaning only the mineDetectionAdder account can call it. This function 
@@ -97,6 +108,7 @@ If the check passes, the function retrieves the MineEventData struct for that ev
 mineEventLog and returns the data fields from the struct.
 
 6. Conclusion
+
 The advent of blockchain signifies a revolutionary shift in technology. The application of smart 
 contracts obviates the need for intermediaries, augments trust and security, and expedites a 
 multitude of processes. The technology is found to be suitable for the variety of different 
